@@ -1,0 +1,19 @@
+name: flutter_ai_ui
+description: A minimal Flutter project with onboarding, home and chat screens (UI only).
+publish_to: "none"
+version: 0.0.1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  smooth_page_indicator: ^1.0.0+2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/robot.png
+
